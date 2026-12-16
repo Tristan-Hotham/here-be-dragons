@@ -1,3 +1,5 @@
+> **Release note, 16 December 2026.** The corrected LICENSE covers the original code under MIT and the author’s text and derived data under CC BY-SA 4.0 where the author holds the rights. The Hull Domesday notice in the original archive was unrelated. See LICENSE for separate source terms. See [LICENCES.md](LICENCES.md) for component terms. The methods below describe the original study.
+
 # Here Be Dragons
 
 The dragons, worms and wyrms of British folklore and place names. Does every dragon sit next to a church, a barrow, a hillfort or a river? This study places 26 named dragon, worm and serpent legends at the village, hill or wood their written source names, collects all 135 Dragon, Drake, Worm and Serpent names on the Ordnance Survey's open gazetteer of Great Britain, and compares each with 50 ordinary places of the same kind from the same 50 km square, and with random points of land.
